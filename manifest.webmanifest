@@ -7,10 +7,14 @@
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f6f2f1",
-  "theme_color": "#5a4047",
+  "theme_color": "#5a4148",
   "lang": "en",
   "dir": "ltr",
-  "categories": ["business", "productivity", "finance"],
+  "categories": [
+    "business",
+    "productivity",
+    "finance"
+  ],
   "icons": [
     {
       "src": "icon-192.png",
